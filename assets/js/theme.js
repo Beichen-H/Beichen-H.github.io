@@ -8,7 +8,7 @@ let toggleThemeSetting = () => {
 // Change the theme setting and apply the theme.
 let setThemeSetting = (themeSetting) => {
   try {
-    localStorage.setItem("theme", themeSetting);
+    localStorage.setItem("themePreference", themeSetting);
   } catch {
     // Still allow theme changes for the current page when storage is blocked.
   }
@@ -263,21 +263,18 @@ let transTheme = () => {
   }, 500);
 };
 
-// Determine the expected state of the theme toggle, which can be "dark", "light", or
-// "system". Default is "system".
+// The old site automatically saved "system" on every first visit. Keep explicit
+// light/dark choices, but only follow the OS when selected in the footer.
 let determineThemeSetting = () => {
-  let themeSetting = document.documentElement.getAttribute("data-theme-setting");
-  if (!themeSetting) {
-    try {
-      themeSetting = localStorage.getItem("theme");
-    } catch {
-      return "system";
-    }
+  const current = document.documentElement.getAttribute("data-theme-setting");
+  if (current) return current;
+  try {
+    const preference = localStorage.getItem("themePreference");
+    if (["light", "dark", "system"].includes(preference)) return preference;
+    return localStorage.getItem("theme") === "dark" ? "dark" : "light";
+  } catch {
+    return "light";
   }
-  if (themeSetting != "dark" && themeSetting != "light" && themeSetting != "system") {
-    themeSetting = "system";
-  }
-  return themeSetting;
 };
 
 // Determine the computed theme, which can be "dark" or "light". If the theme setting is
@@ -303,9 +300,8 @@ function updateThemeControls() {
 }
 
 let initTheme = () => {
-  let themeSetting = determineThemeSetting();
-
-  setThemeSetting(themeSetting);
+  document.documentElement.setAttribute("data-theme-setting", determineThemeSetting());
+  applyTheme();
 
   // Add event listener to the theme toggle button.
   document.addEventListener("DOMContentLoaded", function () {
