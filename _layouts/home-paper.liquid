@@ -1,0 +1,12 @@
+---
+---
+<a class="entry" href="{{ '/publications/' | relative_url }}#{{ entry.key }}">
+  <span>
+    {{ entry.title | split: ': ' | first | escape }}
+    <span class="muted">
+      {{ entry.journal | default: entry.booktitle | escape }}
+      {% if entry.note %} · {{ entry.note | escape }}{% endif %}
+    </span>
+  </span>
+  <span class="year">{{ entry.year }}</span>
+</a>

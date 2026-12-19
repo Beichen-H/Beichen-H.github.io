@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include metadata.liquid %}
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>{{ site.icon }}</text></svg>"
+    >
+    <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url | bust_file_cache }}">
+    <script>
+      // Honor the theme selected on the other pages, otherwise follow the system.
+      try {
+        const theme = localStorage.getItem('theme');
+        if (theme === 'dark' || theme === 'light') document.documentElement.style.colorScheme = theme;
+      } catch {
+        // Storage can be disabled.
+      }
+    </script>
+    <script defer src="{{ '/assets/js/home.js' | relative_url | bust_file_cache }}"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <picture>
+          {% if site.imagemagick.enabled %}
+            <source type="image/webp" srcset="{{ page.portrait | replace: '.png', '-480.webp' | relative_url }}">
+          {% endif %}
+          <img src="{{ page.portrait | relative_url | bust_file_cache }}" alt="" width="68" height="68">
+        </picture>
+        <div>
+          <h1>
+            {{ site.first_name }}
+            {{ site.last_name }}
+          </h1>
+          <p class="muted">{{ page.affiliation }}</p>
+        </div>
+      </header>
+      <p class="intro">{{ page.description }}</p>
+      {{ content }}
+      <div class="contact">
+        <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
+        <a href="{{ '/cv/' | relative_url }}">CV <span aria-hidden="true">↗</span></a>
+      </div>
+      <nav aria-label="Academic work">
+        {% assign sections = 'Publications,Projects,Teaching,News' | split: ',' %}
+        {% for section in sections %}
+          {% assign slug = section | downcase %}
+          <a id="tab-{{ slug }}" href="{{ slug | prepend: '/' | append: '/' | relative_url }}" data-section="{{ slug }}">{{ section }}</a>
+        {% endfor %}
+      </nav>
+      <section id="publications">
+        {% bibliography --template home-paper --group_by none --query @*[selected=true]* %}
+      </section>
+      <section id="projects" hidden>
+        <ul>
+          {% assign projects = site.projects | where: 'category', 'work' | sort: 'importance' %}
+          {% for project in projects %}
+            <li>
+              <a class="entry" href="{{ project.url | relative_url }}">
+                <span>
+                  {{- project.title | escape -}}
+                  <span class="muted">{{ project.description | escape }}</span></span
+                >
+                <span class="year" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+        <a class="more" href="{{ '/projects/' | relative_url }}">All projects →</a>
+      </section>
+      <section id="teaching" hidden>
+        <a class="entry" href="{{ '/teaching/' | relative_url }}">
+          <span>STAT 207 · Data Science Exploration<span class="muted">Course Assistant · UIUC</span></span>
+          <span class="year">2025–present</span>
+        </a>
+      </section>
+      <section id="news" hidden>
+        <ul>
+          {% assign news = site.news | sort: 'date' | reverse %}
+          {% for item in news limit: 3 %}
+            <li class="entry">
+              {% if item.inline %}
+                <span>{{ item.content | strip_html | strip }}</span>
+              {% else %}
+                <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+              {% endif %}
+              <time class="year" datetime="{{ item.date | date: '%F' }}">{{ item.date | date: '%b %Y' }}</time>
+            </li>
+          {% endfor %}
+        </ul>
+        <a class="more" href="{{ '/news/' | relative_url }}">All news →</a>
+      </section>
+    </main>
+  </body>
+</html>
