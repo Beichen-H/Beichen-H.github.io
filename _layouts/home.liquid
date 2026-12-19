@@ -9,13 +9,14 @@ layout: default
     </header>
     <picture>
       {% if site.imagemagick.enabled %}
+        {% assign portrait_base = page.portrait | split: '.' | first %}
         <source
           type="image/webp"
-          srcset="{{ page.portrait | replace: '.png', '-480.webp' | relative_url }} 480w, {{ page.portrait | replace: '.png', '-800.webp' | relative_url }} 800w"
-          sizes="(max-width: 700px) 100px, 248px"
+          srcset="{{ portrait_base | append: '-480.webp' | relative_url }} 480w, {{ portrait_base | append: '-800.webp' | relative_url }} 800w"
+          sizes="(max-width: 700px) 201px, 330px"
         >
       {% endif %}
-      <img src="{{ page.portrait | relative_url | bust_file_cache }}" alt="{{ site.first_name }} {{ site.last_name }}" width="248" height="248">
+      <img src="{{ page.portrait | relative_url | bust_file_cache }}" alt="{{ site.first_name }} {{ site.last_name }}" width="248" height="331">
     </picture>
     <div class="bio">{{ content }}</div>
     <div class="actions">

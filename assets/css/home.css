@@ -269,16 +269,19 @@ body :is(a, button):focus-visible {
 .introduction picture {
   grid-column: 2;
   grid-row: 1 / 5;
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 7px;
 }
 .introduction img {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 1;
+  height: 100%;
   object-fit: cover;
-  object-position: 50% 6%;
-  border-radius: 7px;
-  border: 1px solid var(--rule);
+  object-position: 50% 35%;
+  transform: scale(1.33);
+  transform-origin: 38% 23%;
 }
 .bio {
   margin-top: 32px;
@@ -475,6 +478,11 @@ body :is(a, button):focus-visible {
   }
   .introduction picture {
     grid-row: 1;
+    aspect-ratio: 4 / 5;
+  }
+  .introduction img {
+    transform: scale(1.65);
+    transform-origin: 38% 18%;
   }
   .introduction > :not(header, picture) {
     grid-column: 1/-1;

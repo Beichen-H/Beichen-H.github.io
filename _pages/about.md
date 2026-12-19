@@ -2,7 +2,7 @@
 layout: home
 title: About
 permalink: /
-portrait: /assets/img/prof_pic.png
+portrait: /assets/img/beichen-outdoors.jpg
 description: Beichen Hu studies human–AI collaboration and educational data mining at the University of Illinois Urbana-Champaign.
 ---
 
