@@ -1,20 +1,17 @@
 // Has to be in the head tag, otherwise a flicker effect will occur.
 
-// Toggle through light, dark, and system theme settings.
+// Toggle the visible theme in one click, even when following the system.
 let toggleThemeSetting = () => {
-  let themeSetting = determineThemeSetting();
-  if (themeSetting == "system") {
-    setThemeSetting("light");
-  } else if (themeSetting == "light") {
-    setThemeSetting("dark");
-  } else {
-    setThemeSetting("system");
-  }
+  setThemeSetting(determineComputedTheme() === "dark" ? "light" : "dark");
 };
 
 // Change the theme setting and apply the theme.
 let setThemeSetting = (themeSetting) => {
-  localStorage.setItem("theme", themeSetting);
+  try {
+    localStorage.setItem("theme", themeSetting);
+  } catch {
+    // Still allow theme changes for the current page when storage is blocked.
+  }
 
   document.documentElement.setAttribute("data-theme-setting", themeSetting);
 
@@ -58,6 +55,7 @@ let applyTheme = () => {
   }
 
   document.documentElement.setAttribute("data-theme", theme);
+  updateThemeControls();
 
   // Add class to tables.
   let tables = document.getElementsByTagName("table");
@@ -268,7 +266,14 @@ let transTheme = () => {
 // Determine the expected state of the theme toggle, which can be "dark", "light", or
 // "system". Default is "system".
 let determineThemeSetting = () => {
-  let themeSetting = localStorage.getItem("theme");
+  let themeSetting = document.documentElement.getAttribute("data-theme-setting");
+  if (!themeSetting) {
+    try {
+      themeSetting = localStorage.getItem("theme");
+    } catch {
+      return "system";
+    }
+  }
   if (themeSetting != "dark" && themeSetting != "light" && themeSetting != "system") {
     themeSetting = "system";
   }
@@ -291,6 +296,12 @@ let determineComputedTheme = () => {
   }
 };
 
+function updateThemeControls() {
+  const dark = document.documentElement.dataset.theme === "dark";
+  document.getElementById("light-toggle")?.setAttribute("aria-pressed", String(dark));
+  document.getElementById("system-theme")?.setAttribute("aria-pressed", String(determineThemeSetting() === "system"));
+}
+
 let initTheme = () => {
   let themeSetting = determineThemeSetting();
 
@@ -298,11 +309,9 @@ let initTheme = () => {
 
   // Add event listener to the theme toggle button.
   document.addEventListener("DOMContentLoaded", function () {
-    const mode_toggle = document.getElementById("light-toggle");
-
-    mode_toggle.addEventListener("click", function () {
-      toggleThemeSetting();
-    });
+    updateThemeControls();
+    document.getElementById("light-toggle")?.addEventListener("click", toggleThemeSetting);
+    document.getElementById("system-theme")?.addEventListener("click", () => setThemeSetting("system"));
   });
 
   // Add event listener to the system theme preference change.
