@@ -15,16 +15,19 @@ layout: default
     <section class="project-group">
       <h2>{{ group }}</h2>
       {% for project in projects %}
-        <a class="project-row" href="{{ project.url | relative_url }}">
+        <article class="project-row">
           <div>
             {% if project.context -%}
               <span class="project-context">{{ project.context | escape }}</span>
             {%- endif %}
-            <h3>{{ project.title | escape }}</h3>
+            <h3>
+              <a class="project-title" href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>
+            </h3>
             <p>{{ project.description | escape }}</p>
+            {% include project-resource.liquid project=project %}
           </div>
           <span class="go" aria-hidden="true">→</span>
-        </a>
+        </article>
       {% endfor %}
     </section>
   {% endfor %}

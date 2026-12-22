@@ -241,8 +241,8 @@ body :is(a, button):focus-visible {
 
 .introduction {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 31%;
-  column-gap: 6.5%;
+  grid-template-columns: minmax(0, 1fr) 36%;
+  column-gap: 5%;
   align-items: start;
 }
 .introduction > :not(picture) {
@@ -418,9 +418,6 @@ body :is(a, button):focus-visible {
   .site-links .nav-link {
     font-size: 14px;
   }
-  .introduction {
-    column-gap: 5%;
-  }
 }
 @media (max-width: 700px) {
   .container[role="main"] > .row:has(#toc-sidebar) > div {
@@ -476,7 +473,7 @@ body :is(a, button):focus-visible {
     font-size: 15px;
   }
   .introduction {
-    grid-template-columns: minmax(0, 1fr) clamp(82px, 24vw, 122px);
+    grid-template-columns: minmax(0, 1fr) clamp(94px, 28vw, 142px);
     align-items: center;
   }
   .introduction picture {

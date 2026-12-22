@@ -7,6 +7,7 @@ layout: default
     <p class="project-context">{{ page.context }} · {{ page.period }}</p>
     <h1 class="post-title">{{ page.title }}</h1>
     <p class="case-intro">{{ page.description }}</p>
+    {% include project-resource.liquid project=page %}
   </header>
   <div class="case-body">{{ content }}</div>
 </article>

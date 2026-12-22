@@ -6,6 +6,8 @@ context: Jvala Health · Software engineering
 period: Fall 2026
 category: featured
 importance: 4
+resource_url: https://jvala.tech/
+resource_label: Jvala website
 ---
 
 ## Who should be able to see a check-in?

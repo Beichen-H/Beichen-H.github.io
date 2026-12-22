@@ -1,0 +1,11 @@
+{% assign resource = include.project.resource_url | default: include.project.github %}
+{% if resource %}
+  <a
+    class="project-resource"
+    href="{{ resource | escape }}"
+    aria-label="{{ include.project.resource_label | default: 'GitHub' | escape }} — {{ include.project.title | escape }}"
+  >
+    {{ include.project.resource_label | default: 'GitHub' | escape }}
+    <span aria-hidden="true">↗</span>
+  </a>
+{% endif %}

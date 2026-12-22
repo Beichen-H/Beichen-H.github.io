@@ -6,6 +6,8 @@ context: iRisk Lab · Insurance analytics
 period: Fall 2026
 category: featured
 importance: 2
+github: https://github.com/Beichen-H/irisk-annuity-stress-tests/blob/main/annuity_stress_tests.ipynb
+resource_label: Notebook on GitHub
 ---
 
 ## The timing of payments
