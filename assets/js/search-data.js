@@ -25,14 +25,14 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "Selected projects in AI, academic advising and educational data mining.",
+          description: "Research and engineering projects in causal inference, insurance risk, optimization and software development.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "A summary of my academic background, research experiences, and technical projects.",
+          description: "Beichen Hu’s education, research, professional experience, publications and projects.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -421,23 +421,31 @@ ninja.data = [{
           section: "News",},{id: "news-honored-to-accept-an-invitation-for-membership-into-the-alpha-kappa-delta-sociological-honors-society",
           title: 'Honored to accept an invitation for membership into the Alpha Kappa Delta Sociological...',
           description: "",
+          section: "News",},{id: "news-i-ll-join-ibm-as-a-data-scientist-intern-in-ai-amp-amp-data-analytics-in-summer-2027",
+          title: 'I’ll join IBM as a Data Scientist Intern in AI &amp;amp;amp; Data Analytics...',
+          description: "",
           section: "News",},{id: "projects-rag-academic-advising-agent",
           title: 'RAG Academic Advising Agent',
-          description: "An AI agent designed to automate complex academic advising inquiries at UIUC.",
+          description: "A retrieval-based assistant for UIUC students with questions about prerequisites, credit restrictions and degree requirements.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/advising_agent/";
             },},{id: "projects-llm-research-agent",
-          title: 'LLM RESEARCH AGENT',
+          title: 'LLM Research Agent',
           description: "A verifiable literature retrieval system using Criteria-Driven RAG and Evidence-to-Generate (E2G) pipelines.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/asta_research_agent/";
+            },},{id: "projects-integrating-trial-and-observational-data-for-causal-inference",
+          title: 'Integrating Trial and Observational Data for Causal Inference',
+          description: "When do trial results carry over to a different population? I compared six estimators in R and tested when their conclusions broke down.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/causal-inference/";
             },},{id: "projects-digipulse-platform-cinolu",
           title: 'DigiPulse Platform (CINOLU)',
           description: "Frontend architecture, NgRx state management, and localized QA pipelines for DigiPulse.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/cinolu-digipulse/";
             },},{id: "projects-educational-data-mining",
-          title: 'EDUCATIONAL DATA MINING',
+          title: 'Educational Data Mining',
           description: "Identifying hidden student engagement patterns via clustering and dimensionality reduction.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/educational_data_mining/";
@@ -446,11 +454,26 @@ ninja.data = [{
           description: "Data analysis and quantitative modeling internship project for market insights (Summer 2026).",
           section: "Projects",handler: () => {
               window.location.href = "/projects/idx-exchange/";
+            },},{id: "projects-stress-testing-annuity-reserves",
+          title: 'Stress Testing Annuity Reserves',
+          description: "Low rates and longer lifetimes put the most pressure on both annuities I modeled. The deferred example was especially sensitive.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/irisk/";
+            },},{id: "projects-pilot-enrollment-and-clinician-review-for-flair",
+          title: 'Pilot Enrollment and Clinician Review for FLAIR',
+          description: "I built enrollment and consent features for Jvala Health and tested the clinician review workflow with six weeks of synthetic patient records.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/jvala/";
             },},{id: "projects-loopower",
           title: 'Loopower',
           description: "A portable, contract-first skill library for Codex-native sub-agent workflows and DAG execution governance.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/loopower/";
+            },},{id: "projects-optimizing-weekly-staff-schedules",
+          title: 'Optimizing Weekly Staff Schedules',
+          description: "Our team compared two ways to schedule 53 staff members. Seven more people could walk between consecutive labs in five minutes, at the cost of eight highly preferred assignments.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/staff-scheduling/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
