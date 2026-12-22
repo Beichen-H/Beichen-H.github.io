@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<div class="post portfolio">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+  </header>
+  {% assign groups = 'Selected work,Earlier work' | split: ',' %}
+  {% for group in groups %}
+    {% if forloop.first %}
+      {% assign projects = site.projects | where: 'category', 'featured' | sort: 'importance' %}
+    {% else %}
+      {% assign projects = site.projects | where: 'category', 'work' | sort: 'importance' %}
+    {% endif %}
+    <section class="project-group">
+      <h2>{{ group }}</h2>
+      {% for project in projects %}
+        <a class="project-row" href="{{ project.url | relative_url }}">
+          <div>
+            {% if project.context -%}
+              <span class="project-context">{{ project.context | escape }}</span>
+            {%- endif %}
+            <h3>{{ project.title | escape }}</h3>
+            <p>{{ project.description | escape }}</p>
+          </div>
+          <span class="go" aria-hidden="true">→</span>
+        </a>
+      {% endfor %}
+    </section>
+  {% endfor %}
+</div>

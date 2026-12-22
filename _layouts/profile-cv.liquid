@@ -1,0 +1,85 @@
+---
+layout: default
+---
+{% assign resume = site.data.cv.cv %}
+<div class="post resume">
+  <header class="post-header">
+    <div class="resume-heading">
+      <h1 class="post-title">{{ resume.name }}</h1>
+      <a class="resume-download" href="{{ page.cv_pdf | relative_url | bust_file_cache }}" download="Beichen_Hu_CV.pdf"
+        >Download CV <span>PDF ↓</span></a
+      >
+    </div>
+    <div class="resume-contact">
+      <span>{{ resume.location }}</span>
+      <a href="mailto:{{ resume.email }}">{{ resume.email }}</a>
+      <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">LinkedIn</a>
+      <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
+    </div>
+    <nav class="resume-nav" aria-label="CV sections">
+      {% for section in resume.sections %}
+        <a href="#{{ section[0] | slugify }}">{{ section[0] | remove: ' Experience' }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  {% for section in resume.sections %}
+    {% assign title = section[0] %}
+    <section class="resume-section" aria-labelledby="{{ title | slugify }}">
+      <h2 id="{{ title | slugify }}">{{ title }}</h2>
+      {% for item in section[1] %}
+        {% if item.label %}
+          <div class="resume-fact">
+            <strong>{{ item.label }}</strong>
+            <span>{{ item.details }}</span>
+          </div>
+        {% else %}
+          <div class="resume-entry">
+            <div class="resume-line">
+              <h3>{{ item.company | default: item.name | escape }}</h3>
+              <span>{{ item.date }}</span>
+            </div>
+            {% if item.position %}
+              <p class="resume-role">
+                {{ item.position | escape -}}
+                {%- if item.location %} · {{ item.location }}{% endif %}
+              </p>
+            {% endif %}
+            {% if item.summary %}
+              <p class="resume-role">{{ item.summary | escape }}</p>
+            {% endif %}
+            {% if item.highlights %}
+              <ul>
+                {% for point in item.highlights %}
+                  <li>{{ point | escape }}</li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+            {% if item.name == 'Optimizing Weekly Staff Schedules' %}
+              <a href="{{ '/projects/staff-scheduling/' | relative_url }}">Compare schedules →</a>
+            {% endif %}
+            {% case item.company %}
+              {% when 'iRisk Lab, UIUC' %}
+                <a href="{{ '/projects/irisk/' | relative_url }}">Annuity stress tests →</a>
+              {% when 'Jvala Health' %}
+                <a href="{{ '/projects/jvala/' | relative_url }}">FLAIR pilot workflow →</a>
+              {% when 'ATLAS AI Exploration Team, UIUC' %}
+                <a href="{{ '/projects/advising_agent/' | relative_url }}">Advising prototype →</a>
+              {% when 'Department of Statistics, UIUC' %}
+                {% if title == 'Research Experience' %}
+                  <a href="{{ '/projects/causal-inference/' | relative_url }}">Simulation results →</a>
+                {% else %}
+                  <a href="{{ '/teaching/' | relative_url }}">Teaching →</a>
+                {% endif %}
+            {% endcase %}
+          </div>
+        {% endif %}
+      {% endfor %}
+      {% if title == 'Publications' -%}
+        <a href="{{ '/publications/' | relative_url }}">Abstracts and papers →</a>
+      {%- endif %}
+      {% if title == 'Selected Projects' -%}
+        <a href="{{ '/projects/' | relative_url }}">More projects →</a>
+      {%- endif %}
+    </section>
+  {% endfor %}
+</div>

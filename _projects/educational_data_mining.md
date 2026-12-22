@@ -1,6 +1,6 @@
 ---
 layout: page
-title: EDUCATIONAL DATA MINING
+title: Educational Data Mining
 description: Identifying hidden student engagement patterns via clustering and dimensionality reduction.
 img: assets/img/edm_tsne_final.png
 importance: 2
@@ -32,13 +32,15 @@ This project focuses on the **xAPI-Edu-Data** dataset, tracking student interact
 </div>
 
 ## Research Motivation
+
 By clustering students based on engagement metrics (e.g., hand-raising, resource visits) and family support levels, we help educators design targeted intervention strategies for "at-risk" learners who might otherwise be overlooked.
 
 ## Technical Methodology
-* **Outlier Analysis:** Combined KNN Distance Plots and Single Linkage Dendrograms to ensure distinct behavioral signatures were preserved for intervention analysis.
-* **Noise Identification:** Used **DBSCAN** as a diagnostic tool to confirm the absence of system-level noise.
-* **Data Scaling:** Applied Z-score Standardization while maintaining categorical integrity for mixed-data algorithms.
-* **Clustering Optimization:** Implemented **Gower Distance** for mixed-type data, followed by **K-Medoids (PAM)** and **K-Prototypes**.
+
+- **Outlier Analysis:** Combined KNN Distance Plots and Single Linkage Dendrograms to ensure distinct behavioral signatures were preserved for intervention analysis.
+- **Noise Identification:** Used **DBSCAN** as a diagnostic tool to confirm the absence of system-level noise.
+- **Data Scaling:** Applied Z-score Standardization while maintaining categorical integrity for mixed-data algorithms.
+- **Clustering Optimization:** Implemented **Gower Distance** for mixed-type data, followed by **K-Medoids (PAM)** and **K-Prototypes**.
 
 <div class="row justify-content-sm-center mt-5">
     <div class="col-sm-auto">
@@ -49,6 +51,7 @@ By clustering students based on engagement metrics (e.g., hand-raising, resource
 </div>
 
 ## Technical Stack
+
 **Algorithms:** K-Medoids, K-Prototypes, DBSCAN, t-SNE  
 **Metrics:** Gower Distance, Z-score Standardization  
 **Visualization:** Seaborn, SciPy, Matplotlib

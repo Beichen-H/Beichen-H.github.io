@@ -291,6 +291,9 @@ body :is(a, button):focus-visible {
   font-size: 17.5px;
   line-height: 1.65;
 }
+.bio p + p {
+  margin-top: 14px;
+}
 .bio a,
 .home-list .entry {
   color: var(--ink);

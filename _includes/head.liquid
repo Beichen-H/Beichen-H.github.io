@@ -76,6 +76,9 @@
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url | bust_css_cache }}">
 <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url | bust_file_cache }}">
+{% if page.layout == 'portfolio' or page.layout == 'case-study' or page.layout == 'profile-cv' %}
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
+{% endif %}
 <script defer src="{{ '/assets/js/navigation.js' | relative_url | bust_file_cache }}"></script>
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
 

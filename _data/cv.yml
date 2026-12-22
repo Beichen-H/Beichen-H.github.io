@@ -1,93 +1,144 @@
 cv:
   name: Beichen Hu
-  label: AI Research Intern & Undergraduate Student
-  email: beichen7@illinois.edu
   location: Urbana, IL
-
+  email: beichen7@illinois.edu
+  website: https://beichen-h.github.io
   social_networks:
     - network: LinkedIn
-      username: your_linkedin_username
+      username: beichen-hu-7b3756325
     - network: GitHub
-      username: your_github_username
+      username: Beichen-H
 
   sections:
     Education:
-      - institution: University of Illinois, Urbana-Champaign
-        location: Urbana, IL
-        area: Statistics & Sociology
-        studyType: Bachelor of Science & Bachelor of Arts
-        start_date: 2024-08
-        end_date: 2028-05
-        score: "4.0/4.0"
-        courses: "Machine Learning, R Programming, Python, Java, C++, Calculus, Discrete Structures, Statistics and Probability, Data Analysis, Data Visualization, Data Management, Social Research Methods"
+      - name: University of Illinois Urbana-Champaign
+        date: Expected May 2028
+        summary: B.S. in Computer Science + Statistics and Sociology
         highlights:
-          - "Minor: Computer Science & Data Science"
+          - "Minor in Data Science. Major GPA: 4.0/4.0."
+          - "Coursework: Machine learning, unsupervised learning, statistics and probability, calculus, discrete structures, data analysis, data management, social research methods, R, Python, Java and C++."
 
-    Experience:
-      - company: ATLAS - AI Exploration Team, University of Illinois Urbana-Champaign
+    Upcoming:
+      - company: IBM
+        position: Incoming Data Scientist Intern, AI & Data Analytics
+        date: Summer 2027
+
+    Research Experience:
+      - company: Department of Statistics, UIUC
+        position: Undergraduate Researcher
+        location: Urbana, IL
+        date: Aug – Dec 2026
+        highlights:
+          - "Worked with Prof. Ruoqi Yu to implement six causal estimators in R. Ran 1,000 simulations in each of 10 scenarios, with 400 randomized and 2,000 observational records per replicate."
+          - "Under simulated population shift, augmented inverse probability weighting reduced absolute bias from 0.491 to 0.010 and RMSE from 0.532 to 0.268 compared with the unadjusted trial estimate."
+          - "Identified when nonlinear confounding and misspecified models led to poor interval coverage."
+
+      - company: iRisk Lab, UIUC
+        position: Undergraduate Research Assistant
+        location: Urbana, IL
+        date: Aug – Dec 2026
+        highlights:
+          - "Studied insurance risk with Prof. Frank Quan in collaboration with the Illinois Department of Insurance. Built an archive of 14 market series with 9,260 daily observations and a nine-feature dataset of 9,259 rows."
+          - "Simulated immediate and deferred annuity cash flows over 55 years using 5,000 paths per stress case. Compared nine cases and equity allocations of 0%, 5% and 15%."
+          - "Found the greatest pressure on modeled reserves when low interest rates coincided with longer lifetimes. Compared the average reserve in the upper 30% of scenarios for both products."
+
+      - company: Zhejiang University
+        position: Research Assistant, Prof. Hui Liu’s Research Team
+        location: Hangzhou, China · Remote
+        date: Mar 2024 – Present
+        highlights:
+          - "Linked student–AI conversations, reports and grades in Python for 110 students across the 2025 and 2026 cohorts. Extracted 1,113 interaction episodes to study verification, delegation and uptake."
+          - "Found differences in verification across tasks using within-student permutation tests and false discovery rate correction (p = 0.0002, adjusted q = 0.0022)."
+          - "Analyzed 51 students’ interaction trajectories. Clusters separated weakly and showed no statistically significant association with work quality."
+
+    Professional Experience:
+      - company: Jvala Health
+        position: Software Engineering Intern, App Development · ATLAS Internship Program
+        location: Urbana, IL
+        date: Aug – Dec 2026
+        highlights:
+          - "Built features for FLAIR in React, TypeScript and Supabase. Implemented a shared regional Vertex AI client with service-account OAuth, token caching and bounded retries."
+          - "Implemented organization-specific pilot enrollment, versioned consent and access checks across the app, Edge Functions and PostgreSQL."
+          - "Created 16 synthetic patient profiles with 672 daily records for six weeks of enrollment and clinician-review rehearsals. Added automated checks and deployment documentation."
+
+      - company: CINOLU
+        position: Program Manager Trainee · DOWA Program
+        location: Remote
+        date: Jun – Sep 2026
+        highlights:
+          - "Built Angular components and NgRx Signal Stores for DigiPulse application matching, including loading and error states."
+          - "Implemented the AI Match Tracker and Peer Review interfaces in English and French with Tailwind CSS and Angular Material."
+          - "Integrated profile and recommendation APIs, wrote Vitest tests for asynchronous state transitions and failures, and contributed to messaging, analytics and beta feedback."
+
+      - company: IDX Exchange
+        position: Data Analyst Intern
+        location: Boise, ID
+        date: Jun – Sep 2026
+        highlights:
+          - "Processed 30 months of CRMLS data in Python to produce 1,062,971 listing and sale events and a separate dataset of 447,663 closed sales. Automated incremental ingestion, deduplication, date checks and outlier analysis."
+          - "Compared three pricing models using 50,000 training records and 74,025 later test records. Evaluated mean absolute error, root mean squared error and median percentage error."
+          - "Built 13 dashboards across two Tableau workbooks. In Los Angeles, median days on market rose 12.5% year over year while prices grew 0.6%."
+
+      - company: ATLAS AI Exploration Team, UIUC
         position: AI Research Intern
         location: Urbana, IL
-        start_date: 2026-01
-        end_date: present
+        date: Jan – May 2026
         highlights:
-          - "Architecting a Retrieval-Augmented Generation (RAG) prototype to function as an academic advising assistant agent, designed to automate responses to logistical student inquiries using Python."
-          - "Engineering a vector database pipeline to ingest and index unstructured administrative data (PDF handbooks, FAQs), enabling high-precision semantic search for complex degree requirements."
-          - "Implementing robust prompt engineering and quantitative evaluation metrics to minimize hallucinations, benchmarking the model's accuracy and citation relevance against human advisor standards."
+          - "Built a Streamlit academic advising prototype with LangChain, OpenAI embeddings and Chroma using 11 Statistics and Sociology resources."
+          - "Indexed overlapping 500-character passages with course codes and retrieved eight passages per question. Automated 15 reference questions on prerequisites, credit restrictions and degree requirements."
 
-      - company: Department of Statistics, University of Illinois Urbana-Champaign
-        position: Course Assistant
+      - company: Department of Statistics, UIUC
+        position: Course Assistant, STAT 207 · Data Science Exploration
         location: Urbana, IL
-        start_date: 2025-08
-        end_date: present
+        date: Aug 2025 – Present
         highlights:
-          - "Supported instruction in an introductory statistics and data science course with 400+ students through labs, grading, and weekly office hours."
-          - "Collaborated with instructors to enhance grading consistency and lab design."
-          - "Guided students in Python-based data analysis (hypothesis testing, logistic regression, regularization, and machine learning)."
-
-      - company: Professor Hui Liu's Research Team, Zhejiang University
-        position: Research Assistant
-        location: Hangzhou, China / Remote
-        start_date: 2024-03
-        end_date: present
-        highlights:
-          - "Analyzed unstructured human-AI interaction logs using Python and TF-IDF vectorization to transform sequential dialogue into high-dimensional feature sets."
-          - "Identified distinct learner behavioral archetypes by implementing Hierarchical Clustering, uncovering latent patterns in how users transition between clarification and uptake."
-          - "Engineered over 500 N-gram features and built a Random Forest classifier to predict performance, achieving statistical rigor through Leave-One-Out Cross-Validation (LOOCV) for small-sample optimization."
-          - "Validated predictive behavioral sequences (e.g., Clarify Standards -> Partial Uptake) using Permutation Tests (p<0.01) to ensure the significance of feature importance."
-
-      - company: Glocal
-        position: Community Leadership and Marketing Intern
-        location: Remote
-        start_date: 2024-08
-        end_date: 2025-08
-        highlights:
-          - "Supported the University Pilot Program across multiple institutions, including Priestley College (UK), by coordinating feedback and go-to-market (GTM) strategies."
-          - "Helped train an internal AI agent using pilot data to improve prediction accuracy and decision support."
-          - "Promoted educational equity through cross-campus engagement and data-driven outreach."
+          - "Support a course with over 400 students through labs, weekly office hours and grading. Work with instructors on lab design and grading consistency."
+          - "Guide students through hypothesis testing, logistic regression, regularization and machine learning in Python."
 
     Publications:
-      - title: "The discerning principal: What prompting-uptake behaviors characterize high performers in human-AI collaboration?"
-        authors:
-          - "Liu, H., Xu, Y., Hu, B., & Dong, B."
-        publisher: "Computers & Education. (Under Review)"
-        releaseDate: 2026-01-01
-        
-      - title: "Intelligence Amplification: Cultivating Deep Thinking in the AI Era."
-        authors:
-          - "Hu, B., & Liu, H."
-        publisher: "Shanghai Education: Global Education, Issue 35, pp. 56-61."
-        releaseDate: 2025-01-01
+      - name: "The discerning principal: What prompting–uptake behaviors characterize high performers in human–AI collaboration?"
+        date: 2026
+        summary: "Xu, Y., Hu, B., Dong, B., & Liu, H. International Journal of Educational Technology in Higher Education. Under review."
+      - name: "Intelligence Amplification: Cultivating Deep Thinking in the AI Era"
+        date: 2025
+        summary: "Hu, B., & Liu, H. Shanghai Education: Global Education, issue 35, pp. 56–61."
+
+    Selected Projects:
+      - name: Optimizing Weekly Staff Schedules
+        date: Fall 2026
+        summary: Team project · Python, PuLP
+        highlights:
+          - "Compared two integer programming solutions for 53 staff members across 42 labs and six office-hour sessions. Verified the final assignments against availability and staffing requirements."
+          - "The client chose a schedule that gave 44 staff members consecutive labs within a five-minute walk, up from 37. Highly preferred lab assignments fell from 124 to 116 out of 126."
+
+      - name: LoopPower (MetaAgent)
+        date: 2026
+        summary: Python, FastAPI, React, TypeScript
+        highlights:
+          - "Connected React export screens to a COZE gateway through FastAPI and persistent deployment records. Added change previews, ownership checks and request reservations to prevent stale or duplicate writes."
+          - "Verified 38 targeted client and API checks using mocks. TypeScript checks and the Vite production build passed."
+
+      - name: Sandia National Laboratories Data Challenge
+        date: Nov 2025
+        summary: Python, scikit-learn, pandas
+        highlights:
+          - "Modeled scrap risk in additive manufacturing from build parameters, powder type and spatial distances. Tuned random forests with GridSearchCV and calibrated predicted probabilities."
+          - "At a threshold near 0.18, the model achieved 63.2% recall and 25.1% precision on 1,560 records. Used precision–recall analysis to assess false alarms and Kolmogorov–Smirnov tests to compare virgin and recycled powder sizes."
 
     Skills:
-      - name: Functional
-        keywords: "Statistical Modeling, Data Cleaning, Data Visualization, Data Analytics, Machine Learning"
-      - name: Languages and Tools
-        keywords: "Python, R, Java, C++, SQL, Stata, Microsoft Suite, GitHub"
-      - name: Spoken Languages
-        keywords: "English (Fluent), Mandarin (Native)"
+      - label: Methods
+        details: Statistical modeling, data cleaning, visualization, analytics and machine learning
+      - label: Languages and tools
+        details: Python, R, Java, C++, SQL, Stata, Tableau, Microsoft Office, GitHub and Codex
+      - label: Spoken languages
+        details: Mandarin (native), English (fluent)
 
-    Certificates:
-      - name: Leadership Certificate
-        date: 2025-08-01
-      - name: "Dean's list: Fall 2024, Spring 2025"
-        date: 2025-05-01
+    Honors and Activities:
+      - label: Academic honors
+        details: "Dean’s List, Fall 2024 through Spring 2026 (four semesters). Department of Sociology Undergraduate Scholarship, Sep 2026."
+      - label: Leadership
+        details: Statistics Department Student Ambassador, 2026–2027. Leadership Certificate, Aug 2025.
+      - label: Activities
+        details: Champaign Photography Association, Spring 2025 – Present.
+      - label: Certification
+        details: PADI Advanced Open Water Diver, Jun 2026.

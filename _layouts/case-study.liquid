@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="post case-study">
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← All projects</a>
+  <header class="post-header">
+    <p class="project-context">{{ page.context }} · {{ page.period }}</p>
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="case-intro">{{ page.description }}</p>
+  </header>
+  <div class="case-body">{{ content }}</div>
+</article>

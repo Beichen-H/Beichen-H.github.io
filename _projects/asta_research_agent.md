@@ -1,6 +1,6 @@
 ---
 layout: page
-title: LLM RESEARCH AGENT 
+title: LLM Research Agent
 description: A verifiable literature retrieval system using Criteria-Driven RAG and Evidence-to-Generate (E2G) pipelines.
 img: assets/img/asta_pipeline.jpg
 importance: 3
@@ -21,10 +21,10 @@ This project was developed as a technical evaluation of **Asta**, an AI-driven l
 
 ## Technical Innovations
 
-* **Intent Decomposition:** Translates natural language queries into 3 structured screening criteria and expanded API search terms.
-* **Multi-Agent Ensemble Evaluator:** A hybrid scoring system that blends **Vector Cosine Similarity (40%)**, **LLM-as-a-Judge (40%)**, and **Bibliometric Impact (20%)** to rank papers by relevance and authority.
-* **TRACE Reasoning Chains:** Autoregressively constructs Knowledge Graph (KG) triples to map how specific sentences in an abstract support a research claim.
-* **Faithfulness Self-Audit:** An independent LLM auditor performs a final consistency check to ensure the generated report does not exaggerate the original paper's findings.
+- **Intent Decomposition:** Translates natural language queries into 3 structured screening criteria and expanded API search terms.
+- **Multi-Agent Ensemble Evaluator:** A hybrid scoring system that blends **Vector Cosine Similarity (40%)**, **LLM-as-a-Judge (40%)**, and **Bibliometric Impact (20%)** to rank papers by relevance and authority.
+- **TRACE Reasoning Chains:** Autoregressively constructs Knowledge Graph (KG) triples to map how specific sentences in an abstract support a research claim.
+- **Faithfulness Self-Audit:** An independent LLM auditor performs a final consistency check to ensure the generated report does not exaggerate the original paper's findings.
 
 <div class="row justify-content-sm-center mt-5">
     <div class="col-sm-auto">
@@ -40,6 +40,7 @@ This project was developed as a technical evaluation of **Asta**, an AI-driven l
 </div>
 
 ## Technical Stack
+
 **Frameworks:** RAG, TRACE, AGREE, E2G  
 **Tools:** Python, OpenAI API, Sentence-Transformers, Semantic Scholar API  
 **Methodology:** Semantic Search, Intent Translation, Multi-Agent Ensemble
