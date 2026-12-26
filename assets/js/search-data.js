@@ -449,9 +449,9 @@ ninja.data = [{
           description: "Identifying hidden student engagement patterns via clustering and dimensionality reduction.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/educational_data_mining/";
-            },},{id: "projects-idx-exchange-data-analysis",
-          title: 'IDX Exchange Data Analysis',
-          description: "Data analysis and quantitative modeling internship project for market insights (Summer 2026).",
+            },},{id: "projects-idx-exchange-real-estate-analytics",
+          title: 'IDX Exchange · Real Estate Analytics',
+          description: "In Los Angeles County, the median sale price rose just 0.6% while the median time on market rose 12.5%. I built Python pipelines and Tableau dashboards to track both trends.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/idx-exchange/";
             },},{id: "projects-stress-testing-annuity-reserves",
