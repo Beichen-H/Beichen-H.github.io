@@ -469,9 +469,9 @@ ninja.data = [{
           description: "A portable, contract-first skill library for Codex-native sub-agent workflows and DAG execution governance.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/loopower/";
-            },},{id: "projects-metaagent",
-          title: 'MetaAgent',
-          description: "I built a COZE export flow that lets users review changes to an AI agent before updating a draft or publishing it.",
+            },},{id: "projects-loopower-amp-metaagent",
+          title: 'Loopower &amp;amp; MetaAgent',
+          description: "I built Loopower to give Codex agents distinct roles and independent review. For MetaAgent, I developed the workflow for previewing and publishing agents to COZE.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/metaagent/";
             },},{id: "projects-optimizing-weekly-staff-schedules",
