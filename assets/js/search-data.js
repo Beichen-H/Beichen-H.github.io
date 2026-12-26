@@ -469,6 +469,11 @@ ninja.data = [{
           description: "A portable, contract-first skill library for Codex-native sub-agent workflows and DAG execution governance.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/loopower/";
+            },},{id: "projects-metaagent",
+          title: 'MetaAgent',
+          description: "I built a COZE export flow that lets users review changes to an AI agent before updating a draft or publishing it.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/metaagent/";
             },},{id: "projects-optimizing-weekly-staff-schedules",
           title: 'Optimizing Weekly Staff Schedules',
           description: "Our team compared two ways to schedule 53 staff members. Seven more people could walk between consecutive labs in five minutes, at the cost of eight highly preferred assignments.",
