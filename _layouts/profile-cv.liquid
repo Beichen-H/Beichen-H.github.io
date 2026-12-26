@@ -56,6 +56,8 @@ layout: default
             {% endif %}
             {% if item.name == 'Optimizing Weekly Staff Schedules' %}
               <a href="{{ '/projects/staff-scheduling/' | relative_url }}">Compare schedules →</a>
+            {% elsif item.name == 'LoopPower (MetaAgent)' %}
+              <a href="{{ '/projects/metaagent/' | relative_url }}">COZE export workflow →</a>
             {% endif %}
             {% case item.company %}
               {% when 'iRisk Lab, UIUC' %}
